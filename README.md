@@ -1,2 +1,41 @@
-# Industry-talk-Case-Study-ORTECH
-Write a short academic report based on the talk supported by academic papers and your own reflection
+**ASSIGNMENT 2 – Industry Talk 2 (ORTECH)**
+
+**Group code:** S03-G2 (DataBridge) 
+
+**Course:** SCST1133 | Data Engineering Ecosystem 
+
+**Lecturer:** *Assoc. Prof. Dr. Mohd Shahizan Othman*
+
+## Overview
+This repository contains the report, reflections and supporting materials for Assignment 2 based on the Industry Talk on **Case Study: ORTECH** delivered by **Muhammad Haziq** (Manager, Analytics Engineering, ORTECH) on 24 November 2026.
+
+## Group Members
+| Name | Matric Number |
+|------|---------------|
+| Aniq Fansuri Bin Fauzi | A26CS0056 |
+| Ariana Qistina Binti Azim Shaharan | A26CS0062 |
+| Lucius Heng Du Meng | A26CS0445 |
+| Nur Salihah Binti Mohd Hayazi | A26CS0456 |
+
+---
+## Repository Structure
+- `content/` 
+  - `cover-page.pdf` 
+  - `speakers-experience.md`
+  - `about-ortech.md`
+  - `data-engineering-steps.md` 
+- `report/`
+  - `members-reflections.md` 
+  - `references.md`
+  - `README.md` 
+
+---
+
+## Log activity
+
+| No | Date | Member | Task | Source / search / AI prompt used | Output / GitHub link |
+|----|------|--------|------|----------------------------------|----------------------|
+| 1  |  11/12    |  Nur Salihah      | Create the GitHub repository and set up repository structure(content/ and report/ ) |  based on assignment 1   |   GitHub                   |
+| 2  |      |        |      |                                  |                      |
+| 3  |      |        |      |                                  |                      |
+| 4  |      |        |      |                                  |                      |
