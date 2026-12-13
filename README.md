@@ -40,4 +40,4 @@ This repository contains the report, reflections and supporting materials for As
 | 3  | 12/12     | Ariana Qistina       | Writing a reflection      | Based on the industry talk                                 | [report/members-reflections.md]                    |
 | 4  | 13/12 | Aniq Fansuri |   Writing about what is ORTECH  | https://ortech.com.my/about-us/ | [content/about-ortech.md](https://github.com/Salihah07/Industry-talk-Case-Study-ORTECH/blob/main/content/about-ortech.md)  |
 | 5 | 13/12 | Aniq Fansuri | Writing a reflection on the talk | Based on the industry talk | [report/members-reflections.md](https://github.com/Salihah07/Industry-talk-Case-Study-ORTECH/blob/main/report/members-reflections.md) |
-| 6 | 13/12 | Aniq Fansuri | Updating log activity on github |  | [README.md] |
+| 6 | 13/12 | Aniq Fansuri | Updating log activity on github |  | [README.md](https://github.com/Salihah07/Industry-talk-Case-Study-ORTECH/blob/main/README.md) |
