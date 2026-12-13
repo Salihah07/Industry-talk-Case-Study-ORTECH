@@ -36,6 +36,6 @@ This repository contains the report, reflections and supporting materials for As
 | No | Date | Member | Task | Source / search / AI prompt used | Output / GitHub link |
 |----|------|--------|------|----------------------------------|----------------------|
 | 1  |  11/12    |  Nur Salihah      | Create the GitHub repository and set up repository structure(content/ and report/ ) |  based on assignment 1   |   GitHub                   |
-| 2  |      |        |      |                                  |                      |
-| 3  |      |        |      |                                  |                      |
+| 2  |  12/12    | Ariana Qistina       | Writing about The Speaker's Experience     |  Based on Industry Talk                                |                      |
+| 3  | 12/12     | Ariana Qistina       | Writinh a Self Reflection     |  Based on the Inddustry Talk                               |                      |
 | 4  |      |        |      |                                  |                      |
