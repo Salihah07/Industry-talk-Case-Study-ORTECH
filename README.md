@@ -37,5 +37,5 @@ This repository contains the report, reflections and supporting materials for As
 |----|------|--------|------|----------------------------------|----------------------|
 | 1  |  11/12    |  Nur Salihah      | Create the GitHub repository and set up repository structure(content/ and report/ ) |  based on assignment 1   |   GitHub                   |
 | 2  | 12/12      | Ariana Qistina       | Writing about The Speaker's Experience     |  Based on the industry talk                                |  content/speakers-experience.md                    |
-| 3  | 12/12     | Ariana Qistina       | Writing a reflection      | Based on the industry talk                                 |                      |
+| 3  | 12/12     | Ariana Qistina       | Writing a reflection      | Based on the industry talk                                 | report/members-reflections.md                     |
 | 4  |      |        |      |                                  |                      |
