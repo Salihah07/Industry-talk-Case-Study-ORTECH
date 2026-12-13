@@ -1,1 +1,3 @@
+**What ORTECH is**
 
+ORTECH is the country’s foremost company that specialize in analytics engineering which enables organizations to achieve data-driven decision-making. With over 100 organizations served, ORTECH focuses on seamless data modernization and advanced analytics which has leading to enhanced operational efficiency and compliance in the BFSI (Banking, Financial services and Insurance) sectors and beyond. Ever since its establishment, ORTECH has been continually advancing the field of data analytics engineering by collaborating with top-tier clients from various sectors and training new generation of data professionals through its Academy.
