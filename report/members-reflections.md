@@ -1,1 +1,2 @@
-
+# Group Reflections
+### From this industry talk, I gained a better understanding of how I can apply knowledge in data engineering to solve real-world problems. From this case study, despite choosing suitable technologies to solve a problem, it is truly important to uderstand the actual needs and any challenges faced by our client. As data engineering student, this sharing made me realise that having a proper project planning through realistic timeline ensure any projects can be completed properly. To sum it all up, this talk made me feel more motivated to become a responsible problem solver.” - ARIANA QISTINA
