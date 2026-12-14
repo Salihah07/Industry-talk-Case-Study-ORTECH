@@ -41,4 +41,5 @@ This repository contains the report, reflections and supporting materials for As
 | 4  | 13/12 | Aniq Fansuri |   Writing about what is ORTECH  | https://ortech.com.my/about-us/ | [content/about-ortech.md](https://github.com/Salihah07/Industry-talk-Case-Study-ORTECH/blob/main/content/about-ortech.md)  |
 | 5 | 13/12 | Aniq Fansuri | Writing a reflection on the talk | Based on the industry talk | [report/members-reflections.md](https://github.com/Salihah07/Industry-talk-Case-Study-ORTECH/blob/main/report/members-reflections.md) |
 | 6 | 13/12 | Aniq Fansuri | Updating log activity on github |  | [README.md](https://github.com/Salihah07/Industry-talk-Case-Study-ORTECH/blob/main/README.md) |
-| 7 | 13/12 | Lucius Heng | Writing about what is project management | https://www.pmi.org/about/what-is-project-management | 
+| 7 | 13/12 | Lucius Heng | Writing about what is project management | https://www.pmi.org/about/what-is-project-management | [content/project_management.md](https://github.com/Salihah07/Industry-talk-Case-Study-ORTECH/blob/main/content/project_management.md)|
+| 8 | 13/12 | Lucius Heng | Writing a reflection on the talk | Based on the industry talk | [report/members-reflections.md](https://github.com/Salihah07/Industry-talk-Case-Study-ORTECH/blob/main/report/members-reflections.md) |
