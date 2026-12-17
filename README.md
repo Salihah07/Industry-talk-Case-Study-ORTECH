@@ -38,8 +38,7 @@ This repository contains the report, reflections and supporting materials for As
 | 1  |  11/12    |  Nur Salihah      | Create the GitHub repository and set up repository structure(content/ and report/ ) |  based on assignment 1   |  https://github.com/Salihah07/Industry-talk-Case-Study-ORTECH          |
 | 2| 12/12| Nur Salihah | Do cover page| Google search: Cover page example | report and|
 | 3  | 12/12      | Ariana Qistina       | Writing about The Speaker's Experience     |  Based on the industry talk  |  Report and [content/speakers-experience.md](https://github.com/Salihah07/Industry-talk-Case-Study-ORTECH/blob/main/content/speakers-experience.md) |
-| 4  | 12/12     | Ariana Qistina       | Writing a reflection      | Based on the industry talk   | Report and 
-[report/members-reflections.md](https://github.com/Salihah07/Industry-talk-Case-Study-ORTECH/blob/main/report/members-reflections.md )             |
+| 4  | 12/12     | Ariana Qistina       | Writing a reflection      | Based on the industry talk   | Report and [report/members-reflections.md](https://github.com/Salihah07/Industry-talk-Case-Study-ORTECH/blob/main/report/members-reflections.md )             |
 | 5 | 13/12 | Aniq Fansuri |   Writing about what is ORTECH  | https://ortech.com.my/about-us/ |Report and [content/about-ortech.md](https://github.com/Salihah07/Industry-talk-Case-Study-ORTECH/blob/main/content/about-ortech.md) |
 | 6 | 13/12 | Aniq Fansuri | Writing a reflection on the talk | Based on the industry talk |Report and [report/members-reflections.md](https://github.com/Salihah07/Industry-talk-Case-Study-ORTECH/blob/main/report/members-reflections.md)|
 | 7 | 13/12 | Aniq Fansuri | Updating log activity on github | |  [README.md] |
