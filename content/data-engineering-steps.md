@@ -1,1 +1,2 @@
-
+**Steps to handle a data engineering project **
+To handle a data engineering project, we must first understand the client’s problem, agree on the scope and needed approvals before starting. This is followed by team alignment, where everyone meets to clarify requirements and plan how to organize the data and schedule. Before starting development, we make sure to ask questions initially to ensure there is no clash with the client. Next, the team builds the solution step by step and conducts testing before handover and closing (ORTECH, n.d).
