@@ -41,11 +41,11 @@ This repository contains the report, reflections and supporting materials for As
 | 4  | 12/12     | Ariana Qistina       | Writing a reflection      | Based on the industry talk   | Report and [report/members-reflections.md](https://github.com/Salihah07/Industry-talk-Case-Study-ORTECH/blob/main/report/members-reflections.md )             |
 | 5 | 13/12 | Aniq Fansuri |   Writing about what is ORTECH  | https://ortech.com.my/about-us/ |Report and [content/about-ortech.md](https://github.com/Salihah07/Industry-talk-Case-Study-ORTECH/blob/main/content/about-ortech.md) |
 | 6 | 13/12 | Aniq Fansuri | Writing a reflection on the talk | Based on the industry talk |Report and [report/members-reflections.md](https://github.com/Salihah07/Industry-talk-Case-Study-ORTECH/blob/main/report/members-reflections.md)|
-| 7 | 13/12 | Aniq Fansuri | Updating log activity on github | |  [README.md] |
+| 7 | 13/12 | Aniq Fansuri | Updating log activity on github | |  [README.md](https://github.com/Salihah07/Industry-talk-Case-Study-ORTECH/blob/main/README.md)|
 | 8 | 13/12 | Lucius Heng | Writing about what is project management | (https://www.pmi.org/about/what-is-project-management) |Report and [content/project_management.md](https://github.com/Salihah07/Industry-talk-Case-Study-ORTECH/blob/main/content/project_management.md)|
 | 9 | 13/12 | Lucius Heng | Writing a reflection on the talk | Based on the industry talk |Report and [report/members-reflections.md](https://github.com/Salihah07/Industry-talk-Case-Study-ORTECH/blob/main/report/members-reflections.md) |
 | 10 | 13/12| Nur Salihah | Steps to handle a data engineering product| Slide from industry talk| Report and [content/data-engineering-steps.md](https://github.com/Salihah07/Industry-talk-Case-Study-ORTECH/blob/main/content/data-engineering-steps.md)|
 |11| 13/12 | Nur Salihah | Writing a reflection | Based on the industry talk | report and [report/members-reflections.md](https://github.com/Salihah07/Industry-talk-Case-Study-ORTECH/blob/main/report/members-reflections.md)|
-|12| 14/12| Nur Salihah | Updating log activity| | [README.md] |
-|13| 14/12| Lucius Heng | Updating log activity | | [README.md]|
-|14 | 14/12 | Ariana Qistina | Updating log activity | | [README.md]|
+|12| 14/12| Nur Salihah | Updating log activity| | [README.md](https://github.com/Salihah07/Industry-talk-Case-Study-ORTECH/blob/main/README.md) |
+|13| 14/12| Lucius Heng | Updating log activity | | [README.md](https://github.com/Salihah07/Industry-talk-Case-Study-ORTECH/blob/main/README.md)|
+|14 | 14/12 | Ariana Qistina | Updating log activity | | [README.md](https://github.com/Salihah07/Industry-talk-Case-Study-ORTECH/blob/main/README.md)|
