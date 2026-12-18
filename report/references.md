@@ -1,7 +1,5 @@
 # References
 
-#### Apexon (n.d.). BSFI. https://www.apexon.com/glossary/bfsi/. Available online (13 December 2026)
-
 #### ORTECH. (n.d.). From business problems to data solutions [Industry sharing talk]
 
 #### ORTECH. (n.d.). Project Retail360: From business problems to a practical analytics solution [UTM student case study briefing].
